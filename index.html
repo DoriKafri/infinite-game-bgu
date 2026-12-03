@@ -339,6 +339,10 @@ section.in .philo{opacity:1;transform:none}
 .ltrk img{height:clamp(26px,4.2vh,46px);width:auto;max-width:200px;object-fit:contain}
 @keyframes lmove{from{transform:translateX(0)}to{transform:translateX(-33.333%)}}
 @media (prefers-reduced-motion:reduce){.ltrk{animation:none}}
+.heart{display:flex;gap:22px;align-items:center;margin-top:5vh;padding:22px 28px;border-radius:18px;background:#fff;border:1px solid rgba(6,31,56,.08);border-inline-start:6px solid var(--y);box-shadow:0 10px 30px rgba(6,31,56,.06);max-width:960px}
+.heart .hi{font-size:40px;line-height:1;color:var(--y)}
+.heart p{margin:0;font-size:clamp(19px,1.7vw,26px);line-height:1.5;color:var(--navy)}
+.heart em{font-style:normal;font-weight:800;color:var(--y)}
 </style>
 </head>
 <body>
@@ -368,6 +372,7 @@ section.in .philo{opacity:1;transform:none}
     <div class="kicker r">לפני שמתחילים</div>
     <div class="q2 r d1">אני כאן היום כדי לשתף <em>מה עובד אצלנו</em> בדבליפ.</div>
     <p class="lead r d3">אין בדברים שלי שום טענה שזו הדרך היחידה, או הדרך הטובה ביותר, עבורכם.</p>
+    <div class="heart r d4"><span class="hi" aria-hidden="true">♥</span><p>כל דבר שאנחנו עושים <em>מתחיל מהלב.</em><br>זה לא אומר שאין לנו גבולות, ושאין טכניקה שאפשר ליישם וללמוד.</p></div>
   </div>
 </section>
 
