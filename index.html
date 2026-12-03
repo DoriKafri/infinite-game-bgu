@@ -299,15 +299,14 @@ section.in .philo{opacity:1;transform:none}
 .philosec .wrap{position:relative;z-index:2;padding-inline-end:min(36vw,560px)}
 @media(max-width:900px){.philosec .wrap{padding-inline-end:0}}
 
-.wawa .wrap{position:relative;z-index:2;padding-inline-end:min(48vw,720px)}
-.wawa .wcol{position:absolute;left:5vw;top:50%;width:min(44vw,660px);aspect-ratio:1.25;transform:translateY(-50%)}
-.wawa .wcol img{position:absolute;border-radius:12px;box-shadow:0 24px 60px rgba(0,0,0,.45)}
-.wawa .wp{left:0;top:0;width:72%;z-index:2}
-.wawa .wd{right:0;top:4%;width:42%;transform:rotate(3deg)}
-.wawa .ws{right:4%;bottom:6%;width:46%;z-index:3;transform:rotate(-2deg)}
-.wawa.in .wd{transform:rotate(3deg)}.wawa.in .ws{transform:rotate(-2deg)}
-.wawa .wcred{position:absolute;left:0;bottom:-6%;font-size:11px;color:rgba(255,255,255,.45);direction:ltr}
-@media(max-width:900px){.wawa .wcol{opacity:.25}.wawa .wrap{padding-inline-end:0}}
+.wawa .wrap{position:relative;z-index:2;padding-inline-end:min(56vw,860px)}
+.wawa .wcol{position:absolute;left:4vw;top:50%;width:min(54vw,820px);margin:0;transform:translateY(-50%)}
+.wawa .wp{display:block;width:100%;border-radius:12px;box-shadow:0 30px 70px rgba(0,0,0,.5)}
+.wawa .wcol figcaption{margin-top:10px;font-size:13px;color:rgba(255,255,255,.6)}
+.wawa .wph{display:flex;gap:12px;margin-top:26px}
+.wawa .wph img{width:min(12vw,180px);aspect-ratio:4/3;object-fit:cover;border-radius:10px;box-shadow:0 14px 30px rgba(0,0,0,.4)}
+.wawa .wcred{margin-top:8px;font-size:10px;color:rgba(255,255,255,.42);direction:ltr;text-align:right}
+@media(max-width:900px){.wawa .wcol{position:relative;left:auto;top:auto;transform:none;width:100%}.wawa{flex-direction:column}.wawa .wrap{padding-inline-end:0}}
 
 .fch .wrap{position:relative;z-index:2;padding-inline-end:min(50vw,760px)}
 .fch .fchart{position:absolute;left:4vw;top:50%;width:min(48vw,720px);transform:translateY(-50%)}
@@ -349,6 +348,21 @@ section.in .philo{opacity:1;transform:none}
 .bt .bs.hot{border-color:var(--y)} .bt .bs.hot b{color:var(--y)}
 .bt .bs span{font-size:15px;line-height:1.4;color:rgba(255,255,255,.82)}
 .bt .ba{align-self:center;font-size:26px;color:var(--y)}
+.trig .wrap{max-width:1240px}
+.hq{margin:10px 0 0;padding:22px 28px;background:#0B0F14;color:#fff;border-radius:14px;text-align:left}
+.hq b{display:block;font-family:Georgia,"Times New Roman",serif;font-size:clamp(26px,3vw,46px);line-height:1.08;letter-spacing:-.01em}
+.hq span{display:block;margin-top:10px;font-size:clamp(13px,1.1vw,17px);line-height:1.45;color:rgba(255,255,255,.82)}
+.tk{margin-top:18px;padding:20px 28px 16px;background:#0B0F14;color:#fff;border-radius:14px;text-align:left}
+.tk h3{margin:0 0 12px;font-size:clamp(18px,1.6vw,26px);color:#fff;text-align:center}
+.tcols{display:grid;grid-template-columns:1fr 1fr;gap:10px 48px}
+.tk h4{margin:0 0 6px;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:#FF3B30}
+.tk ul{margin:0;padding-left:18px;columns:1;font-size:clamp(13px,1.05vw,16px);line-height:1.55;color:#fff}
+.tk li::marker{color:var(--y)}
+.tsrc{margin:10px 0 0;font-size:12px;color:rgba(255,255,255,.55);text-align:right}
+.team{position:absolute;left:10vw;bottom:0;height:46vh;aspect-ratio:2.122;z-index:1;pointer-events:none}
+.team img{position:absolute;object-fit:fill}
+.goldsec{align-items:flex-start;padding-top:13vh}
+.goldsec .ring{top:9vh;margin-top:0;width:min(17vw,210px)}
 </style>
 </head>
 <body>
@@ -500,7 +514,13 @@ section.in .philo{opacity:1;transform:none}
 </section>
 
 <!-- GOLDEN RULES -->
-<section data-t="כללי הזהב">
+<section class="goldsec" data-t="כללי הזהב">
+  <div class="team r d2" aria-label="צוות דבליפ">
+    <img src="assets/team-1.png" alt="" style="left:15.58%;top:0;width:41.33%;height:99.7%">
+    <img src="assets/team-2.png" alt="" style="left:55.6%;top:9.06%;width:44.4%;height:90.94%">
+    <img src="assets/team-3.png" alt="" style="left:33.45%;top:3.87%;width:46.28%;height:95.83%">
+    <img src="assets/team-4.png" alt="" style="left:0;top:3.87%;width:30.09%;height:95.83%">
+  </div>
   <svg class="ring r" viewBox="0 0 220 220" aria-hidden="true">
     <circle class="bgc" cx="110" cy="110" r="90"/>
     <circle class="fg" id="ring" cx="110" cy="110" r="90" transform="rotate(-90 110 110)"/>
@@ -713,7 +733,7 @@ section.in .philo{opacity:1;transform:none}
 </section>
 
 <!-- FLOW CHANNEL -->
-<section class="fch" data-t="מהי זרימה">
+<section class="fch" data-t="Flow">
   <div class="glow tr"></div>
   <div class="fchart r"><svg class="fcs" role="img" aria-label="ערוץ הזרימה: אתגר מול מיומנות. מעל הערוץ חרדה, מתחתיו שעמום" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="Rubik, Heebo, Arial, sans-serif">
   <defs>
@@ -730,7 +750,7 @@ section.in .philo{opacity:1;transform:none}
   <text x="300" y="210" font-size="20" fill="#8F5B00" text-anchor="middle" opacity=".8">אתגר גבוה מדי</text>
   <text x="600" y="420" font-size="40" font-weight="700" fill="#061F38" fill-opacity=".55" text-anchor="middle">שעמום</text>
   <text x="600" y="460" font-size="20" fill="#061F38" fill-opacity=".5" text-anchor="middle">מיומנות גבוהה מדי</text>
-  <text x="0" y="0" font-size="52" font-weight="800" fill="#061F38" text-anchor="middle" transform="translate(440 285) rotate(-33.2)">זרימה</text>
+  <text x="0" y="0" font-size="52" font-weight="800" fill="#061F38" text-anchor="middle" transform="translate(440 285) rotate(-33.2)">FLOW</text>
   <text x="430" y="560" font-size="26" font-weight="700" fill="#061F38" text-anchor="middle">מיומנות</text>
   <text x="0" y="0" font-size="26" font-weight="700" fill="#061F38" text-anchor="middle" transform="translate(48 270) rotate(-90)">אתגר</text>
   <circle r="11" fill="#061F38" stroke="#FFB100" stroke-width="4">
@@ -740,27 +760,26 @@ section.in .philo{opacity:1;transform:none}
 </div>
   <div class="wrap">
     <div class="kicker r">04 · אנשים, משמעות ומנהיגות</div>
-    <h2 class="r">זרימה: כשהאתגר<br>פוגש את המיומנות</h2>
-    <div class="who r d2"><img src="assets/csik-sm.jpg" alt="מיהאי צ׳יקסנטמיהאיי"><div><b>מיהאי צ׳יקסנטמיהאיי</b><span>הפסיכולוג שטבע את המושג ״זרימה״</span></div></div>
-    <p class="lead r d3">זרימה קורית כשהאתגר נמצא ממש בקצה של היכולת שלנו. מעט מדי, משתעממים. יותר מדי, נלחצים.</p>
-    <p class="lead r d4" style="font-size:clamp(15px,1.25vw,19px);margin-top:14px"><b>סטיבן קוטלר</b> הפך את המחקר לרשימה של טריגרים: תנאים שארגון יכול לתכנן בכוונה.</p>
+    <h2 class="r"><span class="ltr">Flow</span>: כשהאתגר<br>פוגש את המיומנות</h2>
+    <div class="who r d2"><img src="assets/csik-sm.jpg" alt="מיהאי צ׳יקסנטמיהאיי"><div><b>מיהאי צ׳יקסנטמיהאיי</b><span>הפסיכולוג שטבע את המושג <span class="ltr">Flow</span></span></div></div>
+    <p class="lead r d3"><span class="ltr">Flow</span> קורה כשהאתגר נמצא ממש בקצה של היכולת שלנו. מעט מדי, משתעממים. יותר מדי, נלחצים.</p>
+    <p class="lead r d4" style="font-size:clamp(15px,1.25vw,19px);margin-top:14px"><b>סטיבן קוטלר</b> הפך את המחקר לרשימה של <span class="ltr">Flow Triggers</span>: תנאים שארגון יכול לתכנן בכוונה.</p>
     <div class="credit r d5">דיוקן: Ehirsh, נחלת הכלל · Wikimedia Commons</div>
   </div>
 </section>
 
 <!-- FLOW -->
-<section data-t="טריגרים לזרימה">
+<section class="trig" data-t="Flow Triggers">
   <div class="wrap">
     <div class="kicker r">04 · אנשים, משמעות ומנהיגות</div>
-    <h2 class="r">מתייחסים לאנשים כאנשים, והם מגיעים לביצועים גבוהים</h2>
-    <p class="sub r">תרבות עבודה טובה נשענת על תנאים שמאפשרים לאנשים להיכנס לזרימה<br><small style="font-size:.72em;opacity:.75">טריגרים אישיים: סטיבן קוטלר · טריגרים קבוצתיים: קית׳ סוייר</small></p>
-    <div class="flow">
-      <div class="r"><h3>טריגרים אישיים</h3><div class="chips">
-        <span class="chip">סקרנות, תשוקה וייעוד</span><span class="chip">עצמאות</span><span class="chip">ריכוז מלא</span><span class="chip">לקיחת סיכון</span><span class="chip">חידוש</span><span class="chip">מורכבות</span><span class="chip">חוסר ודאות</span><span class="chip">מעורבות עמוקה</span><span class="chip">משוב מיידי</span><span class="chip">יעדים ברורים</span><span class="chip">יחס אתגר ומיומנות</span><span class="chip">יצירתיות וזיהוי דפוסים</span>
-      </div></div>
-      <div class="r d2"><h3>טריגרים קבוצתיים</h3><div class="chips">
-        <span class="chip">ריכוז מלא</span><span class="chip">מטרות משותפות</span><span class="chip">סיכון משותף</span><span class="chip">״כן, וגם…״</span><span class="chip">הקשבה קרובה</span><span class="chip">עצמאות ותחושת שליטה</span><span class="chip">שילוב בין האגו</span><span class="chip">היכרות</span><span class="chip">השתתפות שווה</span><span class="chip">תקשורת פתוחה</span>
-      </div></div>
+    <blockquote class="hq r" dir="ltr"><b>Treating Employees Like People Makes Them Work Like Machines</b><span>The truly awesome part of Facebook’s company culture isn’t the unlimited holidays or the free lunches, says Stuart Crabb, former Global Head of Learning. It’s something much deeper.</span></blockquote>
+    <div class="tk r d2" dir="ltr">
+      <h3>22 Flow Triggers: The High Performance Tool Kit</h3>
+      <div class="tcols">
+        <div><h4>Individual Triggers</h4><ul><li>Curiosity/Passion/Purpose</li><li>Autonomy</li><li>Complete Concentration</li><li>Risk</li><li>Novelty</li><li>Complexity</li><li>Unpredictability</li><li>Deep Embodiment</li><li>Immediate Feedback</li><li>Clear Goals</li><li>Challenge/Skills Ratio</li><li>Creativity/Pattern Recognition</li></ul></div>
+        <div><h4>Group Triggers</h4><ul><li>Complete Concentration</li><li>Shared Goals</li><li>Shared Risk</li><li>Yes and…</li><li>Close Listening</li><li>Autonomy/A Sense of Control</li><li>Blending Egos</li><li>Familiarity</li><li>Equal Participation</li><li>Open Communication</li></ul></div>
+      </div>
+      <p class="tsrc">Steven Kotler, <i>The Art of Impossible</i></p>
     </div>
   </div>
 </section>
@@ -768,16 +787,16 @@ section.in .philo{opacity:1;transform:none}
 <!-- WAWA -->
 <section class="dark wawa" data-t="222 שנה">
   <div class="glow"></div>
-  <div class="wcol" aria-label="Wawa: הפוסט המקורי ותמונות">
-    <img class="wp r" src="assets/wawa-post.png" alt="הפוסט המקורי בסלאק: חברה בת 222 שנה, 40% בבעלות העובדים, וסרטון CNBC על Wawa" loading="lazy">
-    <img class="wd r d2" src="assets/wawa-dairy.jpg" alt="מבנה Wawa Dairy Farms ההיסטורי בעיירה Wawa, פנסילבניה" loading="lazy">
-    <img class="ws r d3" src="assets/wawa-store.jpg" alt="סניף Wawa בפילדלפיה" loading="lazy">
-    <div class="wcred">Wawa Dairy Farms (Smallbones, CC0) · Wawa, Philadelphia (ajay_suresh, CC BY 2.0) · Wikimedia Commons</div>
-  </div>
+  <figure class="wcol r" aria-label="הפוסט שלי בסלאק החברתי">
+    <img class="wp" src="assets/wawa-post.png" alt="הפוסט שלי בסלאק החברתי: חברה בת 222 שנה, 40% בבעלות העובדים, וסרטון CNBC על Wawa">
+    <figcaption>הפוסט שלי בסלאק החברתי של דבליפ</figcaption>
+  </figure>
   <div class="wrap">
     <div class="kicker r">משחק אינסופי בפועל</div>
     <div class="q r" style="font-size:clamp(36px,4.6vw,72px)"><span class="ltr" style="color:var(--y)"><span data-count="222">0</span></span> שנה.<br><span class="ltr" style="color:var(--y)"><span data-count="40">0</span>%</span> בבעלות העובדים.</div>
     <p class="lead r d3" style="margin-top:24px">Wawa: רשת שעדיין צומחת וגאה — הוכחה שאפשר לשחק לאורך זמן.</p>
+    <div class="wph r d4"><img src="assets/wawa-dairy.jpg" alt="מבנה Wawa Dairy Farms ההיסטורי בעיירה Wawa, פנסילבניה" loading="lazy"><img src="assets/wawa-store.jpg" alt="סניף Wawa בפילדלפיה" loading="lazy"></div>
+    <div class="wcred">Wawa Dairy Farms (Smallbones, CC0) · Wawa, Philadelphia (ajay_suresh, CC BY 2.0) · Wikimedia Commons</div>
   </div>
 </section>
 
