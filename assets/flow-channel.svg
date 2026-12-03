@@ -13,7 +13,7 @@
   <text x="300" y="210" font-size="20" fill="#8F5B00" text-anchor="middle" opacity=".8">אתגר גבוה מדי</text>
   <text x="600" y="420" font-size="40" font-weight="700" fill="#061F38" fill-opacity=".55" text-anchor="middle">שעמום</text>
   <text x="600" y="460" font-size="20" fill="#061F38" fill-opacity=".5" text-anchor="middle">מיומנות גבוהה מדי</text>
-  <text x="0" y="0" font-size="52" font-weight="800" fill="#061F38" text-anchor="middle" transform="translate(440 285) rotate(-33.2)">זרימה</text>
+  <text x="0" y="0" font-size="52" font-weight="800" fill="#061F38" text-anchor="middle" transform="translate(440 285) rotate(-33.2)">FLOW</text>
   <text x="430" y="560" font-size="26" font-weight="700" fill="#061F38" text-anchor="middle">מיומנות</text>
   <text x="0" y="0" font-size="26" font-weight="700" fill="#061F38" text-anchor="middle" transform="translate(48 270) rotate(-90)">אתגר</text>
   <circle r="11" fill="#061F38" stroke="#FFB100" stroke-width="4">
