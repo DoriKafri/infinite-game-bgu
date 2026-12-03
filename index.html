@@ -401,6 +401,53 @@ section.in .philo{opacity:1;transform:none}
 .rule .stew b{font-weight:700}
 .band .bl{display:block;margin-top:6px;font-size:1.15em;color:var(--amber)}
 .band .bl b{color:var(--navy);font-weight:800}
+
+/* ---------- barn: playbook (en) ---------- */
+.en .wrap{direction:ltr;text-align:left}
+.en .kicker,.en h2,.en p{direction:ltr;text-align:left}
+.en h2{max-width:none;font-size:clamp(30px,3.6vw,54px);line-height:1.08}
+.en h2 em{font-style:normal;display:block;color:var(--navy);text-decoration:underline;text-decoration-color:var(--y);text-decoration-thickness:6px;text-underline-offset:10px}
+.pill{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:#fff;border-radius:99px;padding:5px 12px;font-size:13px;font-weight:600;color:var(--navy);white-space:nowrap}
+.pill i{font-style:normal;font-size:11px;color:var(--muted);font-weight:500}
+.pill:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--c,#0E7C86);order:1}
+.pill i{order:0}.pill span{order:2}
+.opg{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px}
+.opc{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 18px;display:flex;flex-direction:column;gap:8px}
+.opc .no{font-size:12px;font-weight:700;color:var(--amber);letter-spacing:.08em}
+.opc h3{font-size:clamp(16px,1.35vw,20px);color:var(--navy);line-height:1.2;margin:0}
+.opc p{font-size:13.5px;line-height:1.5;flex:1;margin:0}
+.opc .pill{align-self:flex-start}
+.en .band{direction:ltr;text-align:left;border-right:0;border-left:5px solid var(--y)}
+.ofr{display:grid;grid-template-columns:1fr 1.15fr;gap:30px;align-items:center;margin-top:18px}
+.ofr .lead2{font-size:clamp(15px,1.3vw,19px);line-height:1.55;color:var(--muted)}
+.ofr .lead2 b{color:var(--navy)}
+.proof{margin-top:18px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;font-size:14.5px;line-height:1.5;color:var(--navy)}
+.proof .pk{font-size:11px;letter-spacing:.14em;color:var(--amber);font-weight:700;margin-bottom:6px}
+.proof div+div{margin-top:4px}
+.proof .ck:before{content:"✓ ";color:#16A34A;font-weight:700}
+.nextq{margin-top:16px;font-weight:700;color:#C2410C;font-size:15px}
+.fleet{width:100%;height:auto;max-height:58vh}
+.opm{display:grid;grid-template-columns:1fr auto 1.15fr auto 1fr;gap:12px;align-items:center;margin-top:26px}
+.opm .side{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}
+.opm .side .sk,.opm .core .sk{font-size:11px;letter-spacing:.14em;color:#C2410C;font-weight:700}
+.opm .side h3{font-size:22px;color:var(--navy);margin:6px 0 10px}
+.opm ul{list-style:none;margin:0;padding:0;font-size:14.5px;line-height:1.5;color:var(--navy)}
+.opm li:before{content:"✓ ";color:#16A34A;font-weight:700}
+.opm li+li{margin-top:6px}
+.opm .arr{font-size:30px;color:var(--y);font-weight:700}
+.opm .core{background:#0E1621;border:3px solid var(--y);border-radius:18px;padding:20px;color:#fff;box-shadow:0 20px 50px -20px rgba(255,177,0,.45)}
+.opm .core .sk{color:var(--y)}
+.opm .core h3{color:#fff;font-size:22px;margin:6px 0 14px}
+.opm .core .pg{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.opm .core .pill{justify-content:center}
+.opm .core p{font-size:13px;color:#C9D1DA;margin:12px 0 0}
+.vcp{grid-column:3;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px}
+.vcp .vh{display:flex;justify-content:space-between;font-weight:700;color:var(--navy);font-size:15px}
+.vcp .vh small{font-size:11px;letter-spacing:.14em;color:#C2410C}
+.vcp .vb{height:10px;border-radius:9px;background:#EEE;margin-top:10px;overflow:hidden}
+.vcp .vb div{height:100%;width:94%;background:linear-gradient(90deg,var(--y2),var(--y));border-radius:9px}
+.aim{font-size:12.5px;color:var(--muted);margin-top:14px;max-width:560px}
+@media(max-width:900px){.opg{grid-template-columns:1fr 1fr}.ofr{grid-template-columns:1fr}.opm{grid-template-columns:1fr}.opm .arr{display:none}.vcp{grid-column:1}}
 </style>
 </head>
 <body>
@@ -742,6 +789,57 @@ section.in .philo{opacity:1;transform:none}
   </div>
 </section>
 
+<!-- STAIRS -->
+<section class="stairs" data-t="We built our way through it">
+  <div class="wrap">
+    <div class="kicker r">1 · WE SCRATCHED OUR OWN ITCH</div>
+    <h2 class="r">The DevOps services crunch. <em>We built our way through it.</em></h2>
+    <div class="sgrid"><div class="st r" style="--h:48%"><div class="sn">01</div><b>Software factory</b><i>Deliver the change</i><span>Turn intent into a tested implementation.</span></div><div class="st r" style="--h:61%"><div class="sn">02</div><b>AI DevOps agents</b><i>Extend our engineers</i><span>Specialist agents reduce repetitive work.</span></div><div class="st r" style="--h:74%"><div class="sn">03</div><b>Brownfield</b><i>Keep software moving</i><span>Apply the process inside existing systems.</span></div><div class="st r hot" style="--h:87%"><div class="sn">04</div><b>Agentic OS</b><i>Run the business</i><span>Connect management workflows in DTOS.</span></div><div class="st r" style="--h:100%"><div class="sn">05</div><b>AI rollup</b><i>Share the capability</i><span>Our answer becomes an offering for other PS firms.</span></div></div>
+    <div class="dtos r"><div class="dh"><div class="dk">04 · AGENTIC OS</div><b>DTOS · DarkTitan OS</b><span>os.develeap.com — people, agents and the work moving between them</span></div><div class="apps"><div class="app dt"><img src="assets/osapps/darktitan.svg" alt="">DarkTitan</div><div class="app "><img src="assets/osapps/journey.svg" alt="">Journey</div><div class="app "><img src="assets/osapps/dpeople.png" alt="">dPeople</div><div class="app "><img src="assets/osapps/leaptime.svg" alt="">LeapTime</div><div class="app "><img src="assets/osapps/potracker.svg" alt="">PO Tracker</div><div class="app "><img src="assets/osapps/playsafe.png" alt="">PlaySafe</div><div class="app "><img src="assets/osapps/sensors.png" alt="">Sensors</div><div class="app "><img src="assets/osapps/credsops.svg" alt="">CredsOps</div><div class="app "><img src="assets/osapps/contentops.svg" alt="">ContentOps</div><div class="app "><img src="assets/osapps/biznetworkingops.svg" alt="">BizNetworkingOps</div><div class="app "><img src="assets/osapps/daemon.svg" alt="">Daemon</div></div></div>
+  </div>
+</section>
+
+<!-- BARN PLAYBOOK A -->
+<section class="en" data-t="AI is resetting services">
+  <div class="wrap">
+    <div class="kicker r">2 · THE OPPORTUNITY · REINVENT PROFESSIONAL SERVICES</div>
+    <h2 class="r">AI is resetting services.<em>Let’s capture the upside.</em></h2>
+    <div class="opg"><div class="opc r"><div class="no">01</div><h3>More value. Better margins.</h3><p>AI is squeezing the billable-hour model. Use the DevOps Fleet to deliver more customer value at lower cost—and create room for better margins.</p><span class="pill" style="--c:#0E7C86"><i>01</i><span>AI DevOps agents</span></span></div><div class="opc r"><div class="no">02</div><h3>Self-service software</h3><p>Turn user requests into reviewed software changes. DarkTitan opens a new delivery model: less waiting, faster value, accountable approval.</p><span class="pill" style="--c:#2563EB"><i>02</i><span>Software factory</span></span></div><div class="opc r"><div class="no">03</div><h3>Unlock brownfield value</h3><p>Existing software is a market to unlock. Use the factory to modernize, extend and maintain code—turning deferred work into new engagements.</p><span class="pill" style="--c:#7C3AED"><i>03</i><span>Brownfield</span></span></div><div class="opc r"><div class="no">04</div><h3>Turn capability into growth</h3><p>Take all three offers to more customers. DTOS matches needs with expertise across the network—turning referrals and cross-selling into qualified opportunities.</p><span class="pill" style="--c:#DB2777"><i>04</i><span>Agentic OS</span></span></div></div>
+    <div class="band r d4"><b>Our transformation is the playbook.</b> Let’s take it to the market—together.</div>
+  </div>
+</section>
+
+<!-- BARN PLAYBOOK B -->
+<section class="en" data-t="One engineer. A specialist fleet.">
+  <div class="wrap">
+    <div class="kicker r">3 · THE OFFER · AGENTIC DEVOPS FLEET FOR PS DELIVERY</div>
+    <h2 class="r">One engineer. A specialist fleet.<em>A different unit of delivery.</em></h2>
+    <div class="ofr">
+      <div class="r"><p class="lead2"><b>An FDE leads a fleet of 14 specialist agents.</b> Agents investigate, correlate and prepare changes in parallel. The engineer owns context and outcomes; customer approvals stay in place.</p>
+        <div class="proof"><div class="pk">PROOF</div><div class="ck"><b>Published offering:</b> 14 specialist agents across six domains.</div><div class="ck"><b>For PS firms:</b> extend capability without rebuilding every specialist workflow.</div></div>
+        <div class="nextq">What turns specialist work into repeatable delivery? →</div></div>
+      <svg class="fleet r" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg" font-family="Rubik, Arial, sans-serif" role="img" aria-label="An FDE at the center of 14 specialist agents"><line x1="400" y1="300" x2="457" y2="71" stroke="#061F38" stroke-opacity=".1"/><line x1="400" y1="300" x2="563" y2="116" stroke="#061F38" stroke-opacity=".1"/><line x1="400" y1="300" x2="637" y2="197" stroke="#061F38" stroke-opacity=".1"/><line x1="400" y1="300" x2="663" y2="299" stroke="#061F38" stroke-opacity=".1"/><line x1="400" y1="300" x2="638" y2="401" stroke="#061F38" stroke-opacity=".1"/><line x1="400" y1="300" x2="565" y2="483" stroke="#061F38" stroke-opacity=".1"/><line x1="400" y1="300" x2="460" y2="529" stroke="#061F38" stroke-opacity=".1"/><line x1="400" y1="300" x2="343" y2="529" stroke="#061F38" stroke-opacity=".1"/><line x1="400" y1="300" x2="237" y2="484" stroke="#061F38" stroke-opacity=".1"/><line x1="400" y1="300" x2="163" y2="403" stroke="#061F38" stroke-opacity=".1"/><line x1="400" y1="300" x2="137" y2="301" stroke="#061F38" stroke-opacity=".1"/><line x1="400" y1="300" x2="162" y2="199" stroke="#061F38" stroke-opacity=".1"/><line x1="400" y1="300" x2="235" y2="117" stroke="#061F38" stroke-opacity=".1"/><line x1="400" y1="300" x2="340" y2="71" stroke="#061F38" stroke-opacity=".1"/><circle cx="400" cy="300" r="92" fill="#FFB100" fill-opacity=".18"/><circle cx="400" cy="300" r="78" fill="#0E1621" stroke="#FFB100" stroke-width="3"/><text x="400" y="294" text-anchor="middle" fill="#fff" font-size="16" font-weight="600">Your FDE</text><text x="400" y="316" text-anchor="middle" fill="#fff" font-size="14">owns the outcome</text><g><rect x="428" y="55" width="59" height="32" rx="16" fill="#fff" stroke="#EAE3D2"/><circle cx="443" cy="71" r="4.5" fill="#DB2777"/><text x="454" y="76" font-size="14" fill="#061F38" font-weight="500">SRE</text></g><g><rect x="501" y="100" width="124" height="32" rx="16" fill="#fff" stroke="#EAE3D2"/><circle cx="516" cy="116" r="4.5" fill="#DB2777"/><text x="527" y="121" font-size="14" fill="#061F38" font-weight="500">IncidentOps</text></g><g><rect x="570" y="181" width="132" height="32" rx="16" fill="#fff" stroke="#EAE3D2"/><circle cx="585" cy="197" r="4.5" fill="#DB2777"/><text x="596" y="202" font-size="14" fill="#061F38" font-weight="500">Orchestrator</text></g><g><rect x="622" y="283" width="83" height="32" rx="16" fill="#fff" stroke="#EAE3D2"/><circle cx="637" cy="299" r="4.5" fill="#2563EB"/><text x="648" y="304" font-size="14" fill="#061F38" font-weight="500">K8sOps</text></g><g><rect x="588" y="385" width="100" height="32" rx="16" fill="#fff" stroke="#EAE3D2"/><circle cx="603" cy="401" r="4.5" fill="#2563EB"/><text x="614" y="406" font-size="14" fill="#061F38" font-weight="500">CloudOps</text></g><g><rect x="503" y="467" width="124" height="32" rx="16" fill="#fff" stroke="#EAE3D2"/><circle cx="518" cy="483" r="4.5" fill="#2563EB"/><text x="529" y="488" font-size="14" fill="#061F38" font-weight="500">PlatformOps</text></g><g><rect x="422" y="513" width="75" height="32" rx="16" fill="#fff" stroke="#EAE3D2"/><circle cx="437" cy="529" r="4.5" fill="#2563EB"/><text x="448" y="534" font-size="14" fill="#061F38" font-weight="500">DBOps</text></g><g><rect x="297" y="513" width="91" height="32" rx="16" fill="#fff" stroke="#EAE3D2"/><circle cx="312" cy="529" r="4.5" fill="#0E7C86"/><text x="323" y="534" font-size="14" fill="#061F38" font-weight="500">DocsOps</text></g><g><rect x="179" y="468" width="116" height="32" rx="16" fill="#fff" stroke="#EAE3D2"/><circle cx="194" cy="484" r="4.5" fill="#0E7C86"/><text x="205" y="489" font-size="14" fill="#061F38" font-weight="500">ReleaseOps</text></g><g><rect x="118" y="387" width="91" height="32" rx="16" fill="#fff" stroke="#EAE3D2"/><circle cx="133" cy="403" r="4.5" fill="#0E7C86"/><text x="144" y="408" font-size="14" fill="#061F38" font-weight="500">WorkOps</text></g><g><rect x="95" y="285" width="83" height="32" rx="16" fill="#fff" stroke="#EAE3D2"/><circle cx="110" cy="301" r="4.5" fill="#7C3AED"/><text x="121" y="306" font-size="14" fill="#061F38" font-weight="500">SecOps</text></g><g><rect x="100" y="183" width="124" height="32" rx="16" fill="#fff" stroke="#EAE3D2"/><circle cx="115" cy="199" r="4.5" fill="#7C3AED"/><text x="126" y="204" font-size="14" fill="#061F38" font-weight="500">IdentityOps</text></g><g><rect x="169" y="101" width="132" height="32" rx="16" fill="#fff" stroke="#EAE3D2"/><circle cx="184" cy="117" r="4.5" fill="#0E7C86"/><text x="195" y="122" font-size="14" fill="#061F38" font-weight="500">KnowledgeOps</text></g><g><rect x="299" y="55" width="83" height="32" rx="16" fill="#fff" stroke="#EAE3D2"/><circle cx="314" cy="71" r="4.5" fill="#EA580C"/><text x="325" y="76" font-size="14" fill="#061F38" font-weight="500">FinOps</text></g><rect x="250" y="412" width="300" height="28" rx="14" fill="#ECFDF5" stroke="#A7F3D0"/><text x="400" y="431" text-anchor="middle" fill="#047857" font-size="13" font-weight="500">Illustrative many-to-many · Incident response</text></svg>
+    </div>
+  </div>
+</section>
+
+<!-- BARN PLAYBOOK C -->
+<section class="en" data-t="Agentify the service">
+  <div class="wrap">
+    <div class="kicker r">3 · ONE OPERATING MODEL · TWO ENGINES OF TRANSFORMATION</div>
+    <h2 class="r">Agentify the service.<em>Automate the consultancy.</em></h2>
+    <div class="opm">
+      <div class="side r"><div class="sk">CUSTOMER DELIVERY</div><h3>Agentic DevOps Fleet</h3><ul><li>FDE-led specialist agent crews</li><li>DarkTitan implements and verifies changes</li><li>Human accountability for customer outcomes</li></ul></div>
+      <div class="arr">→</div>
+      <div class="core r"><div class="sk">SHARED CAPABILITY FOR PS FIRMS</div><h3>Two engines. One model.</h3><div class="pg"><span class="pill" style="--c:#0E7C86"><i>01</i><span>AI DevOps agents</span></span><span class="pill" style="--c:#2563EB"><i>02</i><span>Software factory</span></span><span class="pill" style="--c:#7C3AED"><i>03</i><span>Brownfield</span></span><span class="pill" style="--c:#DB2777"><i>04</i><span>Agentic OS</span></span></div><p>Less operational friction. More capacity to deliver and grow.</p></div>
+      <div class="arr">←</div>
+      <div class="side r"><div class="sk">BUSINESS MANAGEMENT</div><h3>DTOS</h3><ul><li>Growth, sales and opportunity workflows</li><li>Finance, people and operational coordination</li><li>Agent inbox for decisions and exceptions</li></ul></div>
+      <div class="vcp r"><div class="vh">Value creation potential <small>GROWING</small></div><div class="vb"><div></div></div></div>
+    </div>
+    <p class="aim r">Aim: lower cost to serve and higher margin potential, after platform, integration and oversight costs. Validate firm by firm.</p>
+  </div>
+</section>
+
 <!-- RESPONSE 2 -->
 <section class="dom" data-t="14 סוכנים">
   <div class="wrap">
@@ -757,16 +855,6 @@ section.in .philo{opacity:1;transform:none}
       <div class="card r"><div class="no">Platform &amp; Infrastructure</div><h3>פלטפורמה ותשתית</h3><p>K8sOps · CloudOps · IaCOps · DBOps</p></div>
     </div>
     <div class="band r d4"><b>קודם אצלנו. מחר אצלכם.</b> מה שבנינו על עצמנו הופך להצעה חדשה ללקוחות.</div>
-  </div>
-</section>
-
-<!-- STAIRS -->
-<section class="stairs" data-t="We built our way through it">
-  <div class="wrap">
-    <div class="kicker r">1 · WE SCRATCHED OUR OWN ITCH</div>
-    <h2 class="r">The DevOps services crunch. <em>We built our way through it.</em></h2>
-    <div class="sgrid"><div class="st r" style="--h:48%"><div class="sn">01</div><b>Software factory</b><i>Deliver the change</i><span>Turn intent into a tested implementation.</span></div><div class="st r" style="--h:61%"><div class="sn">02</div><b>AI DevOps agents</b><i>Extend our engineers</i><span>Specialist agents reduce repetitive work.</span></div><div class="st r" style="--h:74%"><div class="sn">03</div><b>Brownfield</b><i>Keep software moving</i><span>Apply the process inside existing systems.</span></div><div class="st r hot" style="--h:87%"><div class="sn">04</div><b>Agentic OS</b><i>Run the business</i><span>Connect management workflows in DTOS.</span></div><div class="st r" style="--h:100%"><div class="sn">05</div><b>AI rollup</b><i>Share the capability</i><span>Our answer becomes an offering for other PS firms.</span></div></div>
-    <div class="dtos r"><div class="dh"><div class="dk">04 · AGENTIC OS</div><b>DTOS · DarkTitan OS</b><span>os.develeap.com — people, agents and the work moving between them</span></div><div class="apps"><div class="app dt"><img src="assets/osapps/darktitan.svg" alt="">DarkTitan</div><div class="app "><img src="assets/osapps/journey.svg" alt="">Journey</div><div class="app "><img src="assets/osapps/dpeople.png" alt="">dPeople</div><div class="app "><img src="assets/osapps/leaptime.svg" alt="">LeapTime</div><div class="app "><img src="assets/osapps/potracker.svg" alt="">PO Tracker</div><div class="app "><img src="assets/osapps/playsafe.png" alt="">PlaySafe</div><div class="app "><img src="assets/osapps/sensors.png" alt="">Sensors</div><div class="app "><img src="assets/osapps/credsops.svg" alt="">CredsOps</div><div class="app "><img src="assets/osapps/contentops.svg" alt="">ContentOps</div><div class="app "><img src="assets/osapps/biznetworkingops.svg" alt="">BizNetworkingOps</div><div class="app "><img src="assets/osapps/daemon.svg" alt="">Daemon</div></div></div>
   </div>
 </section>
 
