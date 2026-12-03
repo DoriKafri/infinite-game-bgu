@@ -373,6 +373,30 @@ section.in .philo{opacity:1;transform:none}
 .heart.wake{margin-top:4vh}.heart.wake p{font-size:clamp(17px,1.45vw,22px)}
 .d6{transition-delay:.9s}
 .reinv{margin-top:22px;padding-inline-start:18px;border-inline-start:4px solid var(--y);font-size:clamp(18px,1.6vw,24px);line-height:1.5;color:rgba(255,255,255,.9);max-width:900px}.reinv b{color:var(--y)}
+
+/* ---------- stairs + DTOS ---------- */
+.stairs .wrap{direction:ltr;text-align:left}
+.stairs .kicker,.stairs h2{direction:ltr;text-align:left}
+.stairs h2{max-width:none}
+.stairs h2 em{font-style:normal;color:var(--amber)}
+.sgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;align-items:end;margin-top:26px;height:clamp(230px,34vh,330px)}
+.st{background:#fff;border:1px solid var(--line);border-top:4px solid var(--navy);border-radius:10px 10px 0 0;padding:14px 14px 12px;display:flex;flex-direction:column;gap:4px;height:var(--h)}
+.st .sn{font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--muted)}
+.st b{font-size:clamp(15px,1.35vw,20px);color:var(--navy);line-height:1.15}
+.st i{font-style:normal;font-weight:600;font-size:13px;color:var(--amber)}
+.st span{font-size:12.5px;line-height:1.35;color:var(--body)}
+.st.hot{background:var(--navy);border-top-color:var(--y)}
+.st.hot b{color:#fff}.st.hot span{color:#D6DCE3}.st.hot i{color:var(--y)}.st.hot .sn{color:var(--y)}
+.dtos{margin-top:18px;background:var(--navy);border-radius:14px;padding:16px 20px;display:flex;align-items:center;gap:22px;color:#fff}
+.dtos .dh{flex:0 0 auto;min-width:200px}
+.dtos .dh .dk{font-size:11px;letter-spacing:.12em;color:var(--y);font-weight:700}
+.dtos .dh b{display:block;font-size:20px;margin-top:2px}
+.dtos .dh span{font-size:12.5px;color:#C9D1DA}
+.apps{display:grid;grid-template-columns:repeat(11,1fr);gap:8px;flex:1}
+.app{text-align:center;font-size:10.5px;color:#DDE3EA;line-height:1.2}
+.app img{width:100%;max-width:46px;aspect-ratio:1;display:block;margin:0 auto 5px;border-radius:11px;object-fit:cover;background:#fff}
+.app.dt img{outline:2px solid var(--y);outline-offset:2px}
+@media(max-width:900px){.sgrid{grid-template-columns:1fr;height:auto}.st{height:auto!important}.dtos{flex-direction:column;align-items:flex-start}.apps{grid-template-columns:repeat(6,1fr);width:100%}}
 </style>
 </head>
 <body>
@@ -729,6 +753,16 @@ section.in .philo{opacity:1;transform:none}
       <div class="card r"><div class="no">Platform &amp; Infrastructure</div><h3>פלטפורמה ותשתית</h3><p>K8sOps · CloudOps · IaCOps · DBOps</p></div>
     </div>
     <div class="band r d4"><b>קודם אצלנו. מחר אצלכם.</b> מה שבנינו על עצמנו הופך להצעה חדשה ללקוחות.</div>
+  </div>
+</section>
+
+<!-- STAIRS -->
+<section class="stairs" data-t="We built our way through it">
+  <div class="wrap">
+    <div class="kicker r">1 · WE SCRATCHED OUR OWN ITCH</div>
+    <h2 class="r">The DevOps services crunch. <em>We built our way through it.</em></h2>
+    <div class="sgrid"><div class="st r" style="--h:48%"><div class="sn">01</div><b>Software factory</b><i>Deliver the change</i><span>Turn intent into a tested implementation.</span></div><div class="st r" style="--h:61%"><div class="sn">02</div><b>AI DevOps agents</b><i>Extend our engineers</i><span>Specialist agents reduce repetitive work.</span></div><div class="st r" style="--h:74%"><div class="sn">03</div><b>Brownfield</b><i>Keep software moving</i><span>Apply the process inside existing systems.</span></div><div class="st r hot" style="--h:87%"><div class="sn">04</div><b>Agentic OS</b><i>Run the business</i><span>Connect management workflows in DTOS.</span></div><div class="st r" style="--h:100%"><div class="sn">05</div><b>AI rollup</b><i>Share the capability</i><span>Our answer becomes an offering for other PS firms.</span></div></div>
+    <div class="dtos r"><div class="dh"><div class="dk">04 · AGENTIC OS</div><b>DTOS · DarkTitan OS</b><span>os.develeap.com — people, agents and the work moving between them</span></div><div class="apps"><div class="app dt"><img src="assets/osapps/darktitan.svg" alt="">DarkTitan</div><div class="app "><img src="assets/osapps/journey.svg" alt="">Journey</div><div class="app "><img src="assets/osapps/dpeople.png" alt="">dPeople</div><div class="app "><img src="assets/osapps/leaptime.svg" alt="">LeapTime</div><div class="app "><img src="assets/osapps/potracker.svg" alt="">PO Tracker</div><div class="app "><img src="assets/osapps/playsafe.png" alt="">PlaySafe</div><div class="app "><img src="assets/osapps/sensors.png" alt="">Sensors</div><div class="app "><img src="assets/osapps/credsops.svg" alt="">CredsOps</div><div class="app "><img src="assets/osapps/contentops.svg" alt="">ContentOps</div><div class="app "><img src="assets/osapps/biznetworkingops.svg" alt="">BizNetworkingOps</div><div class="app "><img src="assets/osapps/daemon.svg" alt="">Daemon</div></div></div>
   </div>
 </section>
 
