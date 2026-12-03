@@ -343,6 +343,12 @@ section.in .philo{opacity:1;transform:none}
 .heart .hi{font-size:40px;line-height:1;color:var(--y)}
 .heart p{margin:0;font-size:clamp(19px,1.7vw,26px);line-height:1.5;color:var(--navy)}
 .heart em{font-style:normal;font-weight:800;color:var(--y)}
+.bt{display:flex;align-items:stretch;gap:14px;margin-top:28px;max-width:560px}
+.bt .bs{flex:1;display:flex;gap:14px;align-items:center;padding:16px 18px;border-radius:16px;background:rgba(6,31,56,.72);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(6px)}
+.bt .bs b{font-size:clamp(40px,4vw,60px);font-weight:900;line-height:1;color:#fff}
+.bt .bs.hot{border-color:var(--y)} .bt .bs.hot b{color:var(--y)}
+.bt .bs span{font-size:15px;line-height:1.4;color:rgba(255,255,255,.82)}
+.bt .ba{align-self:center;font-size:26px;color:var(--y)}
 </style>
 </head>
 <body>
@@ -672,6 +678,7 @@ section.in .philo{opacity:1;transform:none}
     <div class="kicker r">03 · הרמת אסם</div>
     <div class="q r" style="font-size:clamp(40px,5vw,76px)">כל תחום מרים<br><span style="color:var(--y)">קורה אחת.</span></div>
     <p class="lead r d2" style="margin-top:20px;max-width:520px">כמו בהרמת אסם בקהילה: אף אחד לא בונה לבד, והמבנה עולה מהר יותר מכל מה שאדם אחד היה מצליח.</p>
+    <div class="bt r d3"><div class="bs"><b class="ltr">3</b><span>חודשים<br>כל תחום עבד במקביל, עם יעד משותף</span></div><div class="ba" aria-hidden="true">←</div><div class="bs hot"><b class="ltr">48</b><span>שעות<br>חיברנו את הכל ביחד</span></div></div>
   </div>
 </section>
 
