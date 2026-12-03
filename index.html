@@ -485,6 +485,27 @@ section .hhe{direction:rtl!important;text-align:right!important}
 .fsb:hover,.fsb:focus-visible{background:var(--y);border-color:var(--y);color:var(--navy);outline:none}
 body.ondark .fsb{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.22);color:#fff}
 body.ondark .fsb:hover,body.ondark .fsb:focus-visible{background:var(--y);border-color:var(--y);color:var(--navy)}
+.algnsec .wrap{padding-inline-end:min(46vw,670px)}
+.algnsec h2{font-size:clamp(28px,3.3vw,48px)}
+.ggob{position:absolute;left:5vw;top:50%;transform:translateY(-50%);width:min(41vw,600px);z-index:2}
+.ggob .gbk{display:flex;gap:14px;align-items:flex-end;justify-content:center}
+.ggob .gbk img{height:clamp(96px,17vh,176px);width:auto;border-radius:3px;box-shadow:0 14px 28px rgba(6,31,56,.22)}
+.ggob .gcap{margin-top:10px;font-size:12px;color:var(--muted);text-align:center}
+.ggob .gcard{margin-top:14px;background:var(--navy);border-radius:16px;padding:16px 20px 18px}
+.ggob .gh{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.ggob .gh b{font-size:20px;font-weight:800;color:#fff}
+.ggob .gh>span{font-size:12px;font-weight:600;color:var(--y)}
+.ggob .gcard p{font-size:13.5px;line-height:1.55;margin-top:8px;color:#C9D3DE}
+.ggob .gst{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
+.ggob .gst>div{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:10px;padding:8px 10px}
+.ggob .gst b{display:block;font-size:22px;font-weight:800;color:var(--y);direction:ltr;text-align:right;line-height:1.15}
+.ggob .gst>div>span{display:block;font-size:11.5px;line-height:1.35;margin-top:2px;color:#C9D3DE}
+.ggob .gcmp{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin-top:12px;font-size:12.5px}
+.ggob .gq{color:#fff;font-weight:600;flex-basis:100%}
+.ggob .gch{background:rgba(255,255,255,.08);border-radius:999px;padding:3px 10px;color:#C9D3DE}
+.ggob .gch.gw{background:var(--y);color:var(--navy);font-weight:800}
+.ggob .gfoot{margin-top:8px;font-size:10.5px;color:var(--muted)}
+@media(max-width:900px){.algnsec{flex-direction:column}.algnsec .wrap{padding-inline-end:0}.ggob{position:relative;left:auto;top:auto;transform:none;width:100%;margin-top:28px}.ggob .gbk img{height:auto;width:calc((100% - 36px)/4)}}
 </style>
 </head>
 <body>
@@ -679,7 +700,7 @@ body.ondark .fsb:hover,body.ondark .fsb:focus-visible{background:var(--y);border
 </section>
 
 <!-- ORGS SUCCEED -->
-<section data-t="ארגונים מצליחים">
+<section class="algnsec" data-t="ארגונים מצליחים">
   <div class="glow"></div>
   <div class="wrap">
     <div class="kicker r">02 · המשחק האינסופי</div>
@@ -689,6 +710,26 @@ body.ondark .fsb:hover,body.ondark .fsb:focus-visible{background:var(--y);border
     <h3 class="r" style="font-size:clamp(24px,2.6vw,36px);margin-top:26px">המשחק בעסקים הוא חלק מהעבודה.</h3>
     <p class="lead r" style="margin-top:12px">כך נוצרת עבודה שיש בה חיים, יצירתיות ויכולת להתמיד לאורך זמן.</p>
   </div>
+  <aside class="ggob" aria-label="The Great Game of Business ו-SRC Holdings">
+    <div class="gbk r d2">
+      <img src="assets/ggob-great-game.jpg" alt="כריכת הספר The Great Game of Business" loading="lazy">
+      <img src="assets/ggob-stake.jpg" alt="כריכת הספר A Stake in the Outcome" loading="lazy">
+      <img src="assets/ggob-get-in-the-game.jpg" alt="כריכת הספר Get in the Game" loading="lazy">
+      <img src="assets/ggob-change-the-game.jpg" alt="כריכת הספר Change the Game" loading="lazy">
+    </div>
+    <div class="gcap r d2">ספריית <span class="ltr">The Great Game of Business</span>: ג׳ק סטאק ושותפיו, מ-1992 עד 2020</div>
+    <div class="gcard r d3">
+      <div class="gh"><b class="ltr">SRC Holdings</b><span>ספרינגפילד, מיזורי · החברה שבה נולד המשחק</span></div>
+      <p>ב-1983 ג׳ק סטאק ו-12 מנהלים קנו מפעל גוסס של <span class="ltr">International Harvester</span> כדי להציל 119 משרות: <span class="ltr">$100K</span> הון עצמי מול הלוואה של <span class="ltr">$8.9M</span>, אחרי שיותר מ-50 בנקים סירבו. הפתרון שלהם: ספרים פתוחים, וכל עובד לומד לקרוא את המספרים ולשחק כדי לנצח.</p>
+      <div class="gst">
+        <div><b>100%</b><span>בבעלות העובדים · כ-2,000 עובדים-בעלים</span></div>
+        <div><b>60</b><span>עסקים חדשים שיצאו מ-<span class="ltr">SRC</span> מאז 1983</span></div>
+        <div><b>$200M</b><span>שולמו לעובדים-בעלים שפרשו או עזבו</span></div>
+      </div>
+      <div class="gcmp"><span class="gq"><span class="ltr">$1,000</span> שהושקעו ב-1983 היו שווים ב-2023:</span><span class="gch"><span class="ltr">S&amp;P 500 · $53,927</span></span><span class="gch"><span class="ltr">Berkshire · $501,148</span></span><span class="gch gw"><span class="ltr">SRC · $10.8M</span></span></div>
+    </div>
+    <div class="gfoot r d4">מקורות: <span class="ltr">SRC Holdings</span> (2025), <span class="ltr">The Great Game of Business</span> (2023). כריכות: <span class="ltr">Open Library</span>.</div>
+  </aside>
 </section>
 
 <!-- CH 03 -->
