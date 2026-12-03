@@ -289,6 +289,16 @@ section.in .philo{opacity:1;transform:none}
 @media(max-width:900px){.philo{height:44vh;opacity:.25!important}.skys .sky{opacity:.35}}
 .philosec .wrap{position:relative;z-index:2;padding-inline-end:min(36vw,560px)}
 @media(max-width:900px){.philosec .wrap{padding-inline-end:0}}
+
+.wawa .wrap{position:relative;z-index:2;padding-inline-end:min(48vw,720px)}
+.wawa .wcol{position:absolute;left:5vw;top:50%;width:min(44vw,660px);aspect-ratio:1.25;transform:translateY(-50%)}
+.wawa .wcol img{position:absolute;border-radius:12px;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.wawa .wp{left:0;top:0;width:72%;z-index:2}
+.wawa .wd{right:0;top:4%;width:42%;transform:rotate(3deg)}
+.wawa .ws{right:4%;bottom:6%;width:46%;z-index:3;transform:rotate(-2deg)}
+.wawa.in .wd{transform:rotate(3deg)}.wawa.in .ws{transform:rotate(-2deg)}
+.wawa .wcred{position:absolute;left:0;bottom:-6%;font-size:11px;color:rgba(255,255,255,.45);direction:ltr}
+@media(max-width:900px){.wawa .wcol{opacity:.25}.wawa .wrap{padding-inline-end:0}}
 </style>
 </head>
 <body>
@@ -641,11 +651,17 @@ section.in .philo{opacity:1;transform:none}
 </section>
 
 <!-- WAWA -->
-<section class="dark" data-t="222 שנה">
+<section class="dark wawa" data-t="222 שנה">
   <div class="glow"></div>
+  <div class="wcol" aria-label="Wawa: הפוסט המקורי ותמונות">
+    <img class="wp r" src="assets/wawa-post.png" alt="הפוסט המקורי בסלאק: חברה בת 222 שנה, 40% בבעלות העובדים, וסרטון CNBC על Wawa" loading="lazy">
+    <img class="wd r d2" src="assets/wawa-dairy.jpg" alt="מבנה Wawa Dairy Farms ההיסטורי בעיירה Wawa, פנסילבניה" loading="lazy">
+    <img class="ws r d3" src="assets/wawa-store.jpg" alt="סניף Wawa בפילדלפיה" loading="lazy">
+    <div class="wcred">Wawa Dairy Farms (Smallbones, CC0) · Wawa, Philadelphia (ajay_suresh, CC BY 2.0) · Wikimedia Commons</div>
+  </div>
   <div class="wrap">
     <div class="kicker r">משחק אינסופי בפועל</div>
-    <div class="q r" style="font-size:clamp(40px,6vw,88px)"><span class="ltr" style="color:var(--y)"><span data-count="222">0</span></span> שנה.<br><span class="ltr" style="color:var(--y)"><span data-count="40">0</span>%</span> בבעלות העובדים.</div>
+    <div class="q r" style="font-size:clamp(36px,4.6vw,72px)"><span class="ltr" style="color:var(--y)"><span data-count="222">0</span></span> שנה.<br><span class="ltr" style="color:var(--y)"><span data-count="40">0</span>%</span> בבעלות העובדים.</div>
     <p class="lead r d3" style="margin-top:24px">Wawa: רשת שעדיין צומחת וגאה — הוכחה שאפשר לשחק לאורך זמן.</p>
   </div>
 </section>
