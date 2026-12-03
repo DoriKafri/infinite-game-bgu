@@ -507,6 +507,36 @@ body.ondark .fsb:hover,body.ondark .fsb:focus-visible{background:var(--y);border
 .ggob .gfoot{margin-top:8px;font-size:10.5px;color:var(--muted)}
 @media(max-width:900px){.algnsec{flex-direction:column}.algnsec .wrap{padding-inline-end:0}.ggob{position:relative;left:auto;top:auto;transform:none;width:100%;margin-top:28px}.ggob .gbk img{height:auto;width:calc((100% - 36px)/4)}}
 .numsec h2,.numsec .kicker{text-shadow:0 0 14px var(--bg),0 0 28px var(--bg),0 0 44px var(--bg)}
+.brainsec .wrap{max-width:1240px}
+.brainsec h2 em{color:#fff}
+.brainsec .lead2{font-size:clamp(14.5px,1.25vw,19px);line-height:1.5;color:#AFC0D0;margin-top:clamp(8px,1.6vh,18px);max-width:1080px}
+.brainsec .lead2 b{color:#fff}
+.bz{position:relative;display:grid;grid-template-columns:minmax(0,23%) 1fr minmax(0,33%);column-gap:28px;margin-top:clamp(10px,2.4vh,26px)}
+.bzcol,.bzmid{display:flex;flex-direction:column;gap:10px;min-width:0}
+.bzh{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:clamp(10px,.8vw,12px);letter-spacing:.18em;color:#8FA0B3}
+.bzh.c{text-align:center;color:var(--y)}
+.bzsrc,.bzdep{display:flex;flex-direction:column;gap:clamp(6px,1.2vh,13px);position:relative;z-index:2}
+.bzp{display:flex;align-items:center;gap:10px;height:clamp(31px,4.7vh,46px);padding:0 16px;border-radius:999px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.13);color:#DCE3EA;font-size:clamp(12.5px,1.07vw,16px);white-space:nowrap;min-width:0;transition:border-color .6s,background .6s,box-shadow .6s}
+.bzp i{width:7px;height:7px;border-radius:50%;background:#5E6B79;flex:none;transition:background .6s}
+.bzdep .bzp i{background:var(--c)}
+.bzdep .bzp b{color:#fff;font-weight:700}
+.bzdep .bzp em{font-style:normal;margin-left:auto;padding-left:10px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.78em;color:#8FA0B3;overflow:hidden;text-overflow:ellipsis}
+.bzp.on{border-color:var(--y);background:rgba(255,177,0,.07);box-shadow:0 0 0 1px rgba(255,177,0,.22),0 0 22px rgba(255,177,0,.14)}
+.bzsrc .bzp.on i{background:var(--y)}
+.bzmid{align-items:stretch}
+.bzbrain{position:relative;flex:1;min-height:200px}
+.bzbrain canvas{position:absolute;inset:-6% -4%;width:108%;height:112%}
+.bzlines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1;overflow:visible}
+.bzlines path{fill:none;stroke:rgba(255,255,255,.12);stroke-width:1.2;transition:stroke .6s,stroke-width .6s}
+.bzlines path.bzr{stroke:var(--c);stroke-opacity:.35}
+.bzlines path.on{stroke:var(--y);stroke-opacity:1;stroke-width:2.2}
+.bzfoot{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:22px;margin-top:clamp(12px,2.6vh,28px)}
+.brainsec .nextq{margin:0;color:var(--y);font-size:clamp(13.5px,1.15vw,18px);white-space:nowrap}
+.bzflow{display:flex;align-items:center;gap:12px;padding:10px 20px;border-radius:999px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04);color:#fff;font-size:clamp(12.5px,1.07vw,16px);justify-self:center;text-wrap:balance;border-radius:22px}
+.bzfk{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.75em;letter-spacing:.18em;color:#8FA0B3}
+.bzproof{justify-self:end;color:#AFC0D0;font-size:clamp(12px,.95vw,14px);line-height:1.4;max-width:300px;text-wrap:balance}
+.bzproof b{color:#fff}.bzproof .bzok{color:#3DD68C;font-weight:700}
+@media(max-width:900px){.bz{grid-template-columns:1fr;row-gap:18px}.bzmid,.bzlines{display:none}.bzp{height:38px}.bzfoot{grid-template-columns:1fr;justify-items:start;gap:12px}.bzflow{white-space:normal;border-radius:16px}.bzproof{justify-self:start}}
 </style>
 </head>
 <body>
@@ -891,6 +921,26 @@ body.ondark .fsb:hover,body.ondark .fsb:focus-visible{background:var(--y);border
   </div>
 </section>
 
+<!-- DTOS · ORGANIZATIONAL BRAIN -->
+<section class="en dark brainsec" data-t="DTOS runs across the business">
+  <div class="wrap">
+    <div class="kicker r hhe"><span dir="ltr">3 · THE OFFER · DTOS FOR BUSINESS MANAGEMENT</span></div>
+    <h2 class="r hhe">הביצוע הוא רק חצי מהחברה.<em><span class="ltr">DTOS</span> פועל לרוחב כל העסק.</em></h2>
+    <p class="lead2 r d2"><b>Your systems feed one organizational brain.</b> Connect sales, staffing, finance and delivery workflows. <b>Agents prepare the work; accountable people decide.</b></p>
+    <div class="bz r d3" id="bzdiag">
+      <div class="bzcol"><div class="bzh">YOUR SYSTEMS</div><div class="bzsrc"><span class="bzp"><i></i>CRM &amp; opportunities</span><span class="bzp"><i></i>Requests &amp; projects</span><span class="bzp"><i></i>Code &amp; pipelines</span><span class="bzp"><i></i>Finance &amp; contracts</span><span class="bzp"><i></i>People &amp; skills</span><span class="bzp"><i></i>Knowledge &amp; runbooks</span></div></div>
+      <div class="bzmid"><div class="bzh c">ORGANIZATIONAL BRAIN</div><div class="bzbrain"><canvas aria-hidden="true"></canvas></div></div>
+      <div class="bzcol"><div class="bzh">AGENTS IN EVERY DEPARTMENT</div><div class="bzdep"><span class="bzp" style="--c:#2BB3C9"><i></i><b>Sales &amp; Growth</b><em>Research · proposals</em></span><span class="bzp" style="--c:#5B8CFF"><i></i><b>Finance &amp; Operations</b><em>Review · reconcile</em></span><span class="bzp" style="--c:#9B6BFF"><i></i><b>People &amp; Capacity</b><em>Skills · staffing</em></span><span class="bzp" style="--c:#FF5FA8"><i></i><b>Risk &amp; Approvals</b><em>Policy · decisions</em></span><span class="bzp" style="--c:#FFB100"><i></i><b>Service Delivery</b><em>Fleet · DarkTitan</em></span><span class="bzp" style="--c:#3DD68C"><i></i><b>Leadership</b><em>Priorities · outcomes</em></span></div></div>
+      <svg class="bzlines" aria-hidden="true"></svg>
+    </div>
+    <div class="bzfoot r d4">
+      <div class="nextq">Next: two engines of transformation. →</div>
+      <div class="bzflow"><span class="bzfk" id="bzfk">FLOW</span><span id="bzcap">People teams review available specialist capacity</span></div>
+      <div class="bzproof"><span class="bzok">✓</span> <b>Illustrative flow:</b> DTOS coordinates people and agents.</div>
+    </div>
+  </div>
+</section>
+
 <!-- BARN PLAYBOOK C -->
 <section class="en" data-t="Agentify the service">
   <div class="wrap">
@@ -1173,6 +1223,42 @@ document.getElementById('lgA').innerHTML=AI.map((e,i)=>`<span><b>${String.fromCh
 <div class="lb" id="lb"><img src="assets/li-post.png" alt="הפוסט בלינקדאין במסך מלא"></div>
 <script>
 (function(){var lb=document.getElementById('lb'),vp=document.querySelector('.post .vp');if(!vp)return;function op(){lb.classList.add('on')}vp.addEventListener('click',op);vp.addEventListener('keydown',function(e){if(e.key==='Enter'){op();e.preventDefault()}});lb.addEventListener('click',function(){lb.classList.remove('on')});addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('on')},true)})();
+</script>
+<script>
+(()=>{const root=document.getElementById('bzdiag');if(!root)return;
+const sec=root.closest('section'),svg=root.querySelector('.bzlines'),cv=root.querySelector('canvas'),cap=document.getElementById('bzcap'),capk=document.getElementById('bzfk');
+const L=[...root.querySelectorAll('.bzsrc .bzp')],R=[...root.querySelectorAll('.bzdep .bzp')],NS='http://www.w3.org/2000/svg';
+const mk=c=>{const p=document.createElementNS(NS,'path');if(c){p.setAttribute('class','bzr');p.style.setProperty('--c',c)}svg.appendChild(p);return p};
+const pl=L.map(()=>mk()),pr=R.map(el=>mk(el.style.getPropertyValue('--c')));
+const ctx=cv.getContext('2d');let W=0,H=0,P=[],off=null;
+const rnd=s=>()=>(s=s*16807%2147483647,(s-1)/2147483646);
+function gen(){const r=rnd(11),cx=W/2,cy=H/2,rx=W*.40,ry=H*.38,N=Math.round(Math.min(4600,W*H/95)),dpr=Math.min(2,devicePixelRatio||1);
+ const B=[[-.58,.08,.42,.5],[-.25,-.28,.46,.42],[.18,-.26,.48,.44],[.56,.02,.42,.5],[0,.28,.6,.42],[-.32,.38,.36,.3],[.34,.36,.38,.3]];
+ P=[];for(let t=0;P.length<N&&t<N*40;t++){const u=r()*2-1,v=r()*2-1;let f=0;for(const[bx,by,sx,sy]of B)f+=Math.exp(-(((u-bx)/sx)**2+((v-by)/sy)**2));
+  if(r()<Math.min(1,f*.85)-.1){const k=r();P.push({x:cx+u*rx,y:cy+v*ry,r:(r()*1.05+.45)*dpr,a:r()*.6+.35,ph:r()*6.28,sp:r()*1.4+.4,c:k<.16?'255,190,60':k<.21?'150,205,255':'255,236,200'})}}
+ off=document.createElement('canvas');off.width=W;off.height=H;const o=off.getContext('2d');
+ const g=o.createRadialGradient(cx,cy,0,cx,cy,Math.max(rx,ry)*1.15);g.addColorStop(0,'rgba(255,200,100,.26)');g.addColorStop(.5,'rgba(255,177,0,.08)');g.addColorStop(1,'rgba(255,177,0,0)');o.fillStyle=g;o.fillRect(0,0,W,H);
+ o.lineWidth=.55*dpr;const md=(Math.min(W,H)*.055)**2;
+ for(let i=0;i<P.length;i++){const p=P[i];let k=0;for(let j=i+1;j<P.length&&k<3;j++){const q=P[j],d=(p.x-q.x)**2+(p.y-q.y)**2;if(d<md){o.strokeStyle='rgba(255,226,170,'+(.17*(1-d/md)).toFixed(3)+')';o.beginPath();o.moveTo(p.x,p.y);o.lineTo(q.x,q.y);o.stroke();k++}}}
+ draw(0)}
+function draw(t){if(!off)return;ctx.clearRect(0,0,W,H);ctx.drawImage(off,0,0);for(const p of P){ctx.fillStyle='rgba('+p.c+','+(p.a*(.72+.28*Math.sin(t*.001*p.sp+p.ph))).toFixed(3)+')';ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,6.2832);ctx.fill()}}
+function size(){const b=cv.getBoundingClientRect(),dpr=Math.min(2,devicePixelRatio||1),w=Math.round(b.width*dpr),h=Math.round(b.height*dpr);if(!w||(w===W&&h===H))return;W=cv.width=w;H=cv.height=h;gen()}
+function lay(){const b=root.getBoundingClientRect(),c=root.querySelector('.bzbrain').getBoundingClientRect();if(!c.width)return;
+ svg.setAttribute('viewBox','0 0 '+b.width+' '+b.height);const X=c.left-b.left+c.width/2,Y=c.top-b.top+c.height/2;
+ L.forEach((el,i)=>{const r=el.getBoundingClientRect(),x=r.right-b.left+4,y=r.top-b.top+r.height/2,d=X-x;pl[i].setAttribute('d','M'+x+','+y+' C'+(x+d*.55)+','+y+' '+(X-d*.45)+','+Y+' '+X+','+Y)});
+ R.forEach((el,i)=>{const r=el.getBoundingClientRect(),x=r.left-b.left-4,y=r.top-b.top+r.height/2,d=x-X;pr[i].setAttribute('d','M'+X+','+Y+' C'+(X+d*.45)+','+Y+' '+(x-d*.55)+','+y+' '+x+','+y)});
+ size()}
+const SC=[[{s:[0],d:[],c:'Opportunity: a customer needs cloud modernization'},{s:[0,4,5],d:[],c:'DTOS connects relevant skills, playbooks and context'},{s:[0,4,5],d:[0],c:'Sales agents prepare the opportunity brief'},{s:[0,4,5],d:[0,2],c:'People teams review available specialist capacity'},{s:[0,4,5],d:[0,2,1],c:'Finance prepares the commercial review'},{s:[0,4,5],d:[0,2,1],k:'APPROVE',c:'Accountable people decide before commitments'},{s:[0,4,5],d:[4],c:'The approved brief moves into delivery'}],
+ [{s:[1],d:[],c:'Request: reduce the cost of a customer workload'},{s:[1,2,3],d:[],c:'DTOS connects delivery context and commercial scope'},{s:[1,2,3],d:[4],c:'The FinOps agent prepares an optimization proposal'},{s:[1,2,3],d:[4],c:'DarkTitan prepares the implementation and tests'},{s:[1,2,3],d:[4,3],c:'Required checks and customer approval gates apply'},{s:[1,2,3],d:[4,3],k:'APPROVE',c:'Evidence, tests and a rollback plan are attached'},{s:[1,2,3],d:[5],c:'Verified results inform the next operating cycle'}]];
+const ST=SC.flat();let si=3,vis=false,raf=0,last=0,tm=0;
+function show(i){const s=ST[i];L.forEach((el,k)=>{const on=s.s.includes(k);el.classList.toggle('on',on);pl[k].classList.toggle('on',on)});R.forEach((el,k)=>{const on=s.d.includes(k);el.classList.toggle('on',on);pr[k].classList.toggle('on',on)});
+ if(cap.textContent!==s.c){capk.textContent=s.k||'FLOW';cap.textContent=s.c;cap.animate&&cap.animate([{opacity:0,transform:'translateY(4px)'},{opacity:1,transform:'none'}],{duration:450,easing:'ease-out'})}}
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const loop=t=>{raf=requestAnimationFrame(loop);if(t-last<33)return;last=t;draw(t)};
+new IntersectionObserver(es=>es.forEach(e=>{vis=e.isIntersecting;if(vis){lay();if(!reduce){if(!raf)raf=requestAnimationFrame(loop);if(!tm)tm=setInterval(()=>{si=(si+1)%ST.length;show(si)},2600)}}else{cancelAnimationFrame(raf);raf=0;clearInterval(tm);tm=0}}),{threshold:.15}).observe(sec);
+addEventListener('resize',()=>{if(vis)lay()});if(document.fonts)document.fonts.ready.then(()=>{if(vis)lay()});
+root.addEventListener('transitionend',e=>{if(e.target===root&&vis)lay()});
+show(si)})();
 </script>
 </body>
 </html>
