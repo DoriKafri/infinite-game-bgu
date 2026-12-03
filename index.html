@@ -299,12 +299,12 @@ section.in .philo{opacity:1;transform:none}
 .philosec .wrap{position:relative;z-index:2;padding-inline-end:min(36vw,560px)}
 @media(max-width:900px){.philosec .wrap{padding-inline-end:0}}
 
-.wawa .wrap{position:relative;z-index:2;padding-inline-end:min(56vw,860px)}
-.wawa .wcol{position:absolute;left:4vw;top:50%;width:min(54vw,820px);margin:0;transform:translateY(-50%)}
+.wawa .wrap{position:relative;z-index:2;padding-inline-end:min(47vw,690px)}
+.wawa .wcol{position:absolute;left:4vw;top:50%;width:min(43vw,640px);margin:0;transform:translateY(-50%)}
 .wawa .wp{display:block;width:100%;border-radius:12px;box-shadow:0 30px 70px rgba(0,0,0,.5)}
 .wawa .wcol figcaption{margin-top:10px;font-size:13px;color:rgba(255,255,255,.6)}
-.wawa .wph{display:flex;gap:12px;margin-top:26px}
-.wawa .wph img{width:min(12vw,180px);aspect-ratio:4/3;object-fit:cover;border-radius:10px;box-shadow:0 14px 30px rgba(0,0,0,.4)}
+.wawa .wph{display:flex;gap:12px;margin-top:16px}
+.wawa .wph img{width:min(9vw,130px);aspect-ratio:4/3;object-fit:cover;border-radius:10px;box-shadow:0 14px 30px rgba(0,0,0,.4)}
 .wawa .wcred{margin-top:8px;font-size:10px;color:rgba(255,255,255,.42);direction:ltr;text-align:right}
 @media(max-width:900px){.wawa .wcol{position:relative;left:auto;top:auto;transform:none;width:100%}.wawa{flex-direction:column}.wawa .wrap{padding-inline-end:0}}
 
@@ -472,6 +472,12 @@ section .hhe{direction:rtl!important;text-align:right!important}
 .band.tv b{color:var(--y);font-weight:800}
 .band.tv .tvk{display:block;font-size:12px;font-weight:800;letter-spacing:.04em;color:var(--y);margin-bottom:4px}
 .band.tv .tv2{display:block;margin-top:6px;font-weight:700;color:var(--y2)}
+.wawa .wst{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px}
+.wawa .ws{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:10px 12px}
+.wawa .ws b{display:block;font-size:clamp(20px,1.85vw,28px);font-weight:800;color:var(--y);direction:ltr;text-align:right;letter-spacing:-.01em;line-height:1.15}
+.wawa .ws>span{display:block;font-size:12px;line-height:1.35;color:#C9D3DE;margin-top:3px}
+.wawa .wsrc{margin-top:8px;font-size:10.5px;line-height:1.45;color:rgba(255,255,255,.5)}
+@media (max-width:700px){.wawa .wst{grid-template-columns:repeat(2,1fr)}}
 </style>
 </head>
 <body>
@@ -948,8 +954,17 @@ section .hhe{direction:rtl!important;text-align:right!important}
   </figure>
   <div class="wrap">
     <div class="kicker r">משחק אינסופי בפועל</div>
-    <div class="q r" style="font-size:clamp(36px,4.6vw,72px)"><span class="ltr" style="color:var(--y)"><span data-count="222">0</span></span> שנה.<br><span class="ltr" style="color:var(--y)"><span data-count="40">0</span>%</span> בבעלות העובדים.</div>
-    <p class="lead r d3" style="margin-top:24px">Wawa: רשת שעדיין צומחת וגאה — הוכחה שאפשר לשחק לאורך זמן.</p>
+    <div class="q r" style="font-size:clamp(30px,3.3vw,52px)"><span class="ltr" style="color:var(--y)"><span data-count="222">0</span></span> שנה.<br><span class="ltr" style="color:var(--y)"><span data-count="40">0</span>%</span> בבעלות העובדים.</div>
+    <p class="lead r d3" style="margin-top:14px">Wawa: רשת שעדיין צומחת וגאה — הוכחה שאפשר לשחק לאורך זמן.</p>
+    <div class="wst r d4">
+      <div class="ws"><b>1,200</b><span>סניפים ב-14 מדינות <span style="white-space:nowrap">ו-<span class="ltr">DC</span></span></span></div>
+      <div class="ws"><b>51K</b><span>עובדים</span></div>
+      <div class="ws"><b>$19.1B</b><span>מחזור 2025 · מקום 21 בחברות הפרטיות בארה״ב</span></div>
+      <div class="ws"><b>$5.8B</b><span>שווי המניות שבידי העובדים <span class="ltr">(ESOP)</span></span></div>
+      <div class="ws"><b>$109K</b><span>יתרה ממוצעת בחשבון המניות של עובד</span></div>
+      <div class="ws"><b>1992</b><span>שנת הקמת תוכנית המניות לעובדים</span></div>
+    </div>
+    <div class="wsrc r d4">חברה פרטית, בלי שווי שוק: המניות מוערכות פעם בשנה בידי שמאי. הממוצע: יתרות בחשבונות <span class="ltr">($4.14B)</span> חלקי 38,112 עובדים עם יתרה, סוף 2025. מקורות: <span class="ltr">Forbes</span>, <span class="ltr">Wawa</span>, דוח ה-<span class="ltr">ESOP</span> לשנת 2025 <span class="ltr">(Form 5500)</span>.</div>
     <div class="wph r d4"><img src="assets/wawa-dairy.jpg" alt="מבנה Wawa Dairy Farms ההיסטורי בעיירה Wawa, פנסילבניה" loading="lazy"><img src="assets/wawa-store.jpg" alt="סניף Wawa בפילדלפיה" loading="lazy"></div>
     <div class="wcred">Wawa Dairy Farms (Smallbones, CC0) · Wawa, Philadelphia (ajay_suresh, CC BY 2.0) · Wikimedia Commons</div>
   </div>
