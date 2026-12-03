@@ -299,6 +299,16 @@ section.in .philo{opacity:1;transform:none}
 .wawa.in .wd{transform:rotate(3deg)}.wawa.in .ws{transform:rotate(-2deg)}
 .wawa .wcred{position:absolute;left:0;bottom:-6%;font-size:11px;color:rgba(255,255,255,.45);direction:ltr}
 @media(max-width:900px){.wawa .wcol{opacity:.25}.wawa .wrap{padding-inline-end:0}}
+
+.fch .wrap{position:relative;z-index:2;padding-inline-end:min(50vw,760px)}
+.fch .fchart{position:absolute;left:4vw;top:50%;width:min(48vw,720px);transform:translateY(-50%)}
+.fch.in .fchart{transform:translateY(-50%)}
+.fch .fcs{width:100%;height:auto;display:block;filter:drop-shadow(0 20px 40px rgba(6,31,56,.08))}
+.fch .who{display:flex;align-items:center;gap:14px;margin:22px 0 6px}
+.fch .who img{width:68px;height:68px;border-radius:50%;object-fit:cover;object-position:top;border:3px solid var(--y)}
+.fch .who b{display:block;font-size:18px;color:var(--navy)}.fch .who span{font-size:14px;color:var(--muted)}
+.fch .credit{font-size:11px;color:var(--muted);margin-top:18px;opacity:.7}
+@media(max-width:900px){.fch .fchart{opacity:.2}.fch .wrap{padding-inline-end:0}}
 </style>
 </head>
 <body>
@@ -633,12 +643,48 @@ section.in .philo{opacity:1;transform:none}
   </div>
 </section>
 
+<!-- FLOW CHANNEL -->
+<section class="fch" data-t="מהי זרימה">
+  <div class="glow tr"></div>
+  <div class="fchart r"><svg class="fcs" role="img" aria-label="ערוץ הזרימה: אתגר מול מיומנות. מעל הערוץ חרדה, מתחתיו שעמום" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="Rubik, Heebo, Arial, sans-serif">
+  <defs>
+    <linearGradient id="fb" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FFB100" stop-opacity=".25"/><stop offset="1" stop-color="#FFB100" stop-opacity=".75"/></linearGradient>
+  </defs>
+  <rect x="90" y="30" width="680" height="480" fill="#FFFDF7"/>
+  <polygon points="90,30 90,410 670,30" fill="#061F38" fill-opacity=".06"/>
+  <polygon points="190,510 770,510 770,130" fill="#061F38" fill-opacity=".03"/>
+  <polygon points="90,510 190,510 770,130 770,30 670,30 90,410" fill="url(#fb)"/>
+  <line x1="140" y1="460" x2="720" y2="80" stroke="#FFB100" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round"/>
+  <path d="M90 512 H780 M88 510 V20" stroke="#061F38" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M780 512 l-14 -8 v16 z M88 20 l-8 14 h16 z" fill="#061F38"/>
+  <text x="300" y="170" font-size="40" font-weight="700" fill="#8F5B00" text-anchor="middle">חרדה</text>
+  <text x="300" y="210" font-size="20" fill="#8F5B00" text-anchor="middle" opacity=".8">אתגר גבוה מדי</text>
+  <text x="600" y="420" font-size="40" font-weight="700" fill="#061F38" fill-opacity=".55" text-anchor="middle">שעמום</text>
+  <text x="600" y="460" font-size="20" fill="#061F38" fill-opacity=".5" text-anchor="middle">מיומנות גבוהה מדי</text>
+  <text x="0" y="0" font-size="52" font-weight="800" fill="#061F38" text-anchor="middle" transform="translate(440 285) rotate(-33.2)">זרימה</text>
+  <text x="430" y="560" font-size="26" font-weight="700" fill="#061F38" text-anchor="middle">מיומנות</text>
+  <text x="0" y="0" font-size="26" font-weight="700" fill="#061F38" text-anchor="middle" transform="translate(48 270) rotate(-90)">אתגר</text>
+  <circle r="11" fill="#061F38" stroke="#FFB100" stroke-width="4">
+    <animateMotion dur="7s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;.5;1" path="M140 460 L 720 80"/>
+  </circle>
+</svg>
+</div>
+  <div class="wrap">
+    <div class="kicker r">04 · אנשים, משמעות ומנהיגות</div>
+    <h2 class="r">זרימה: כשהאתגר<br>פוגש את המיומנות</h2>
+    <div class="who r d2"><img src="assets/csik-sm.jpg" alt="מיהאי צ׳יקסנטמיהאיי"><div><b>מיהאי צ׳יקסנטמיהאיי</b><span>הפסיכולוג שטבע את המושג ״זרימה״</span></div></div>
+    <p class="lead r d3">זרימה קורית כשהאתגר נמצא ממש בקצה של היכולת שלנו. מעט מדי, משתעממים. יותר מדי, נלחצים.</p>
+    <p class="lead r d4" style="font-size:clamp(15px,1.25vw,19px);margin-top:14px"><b>סטיבן קוטלר</b> הפך את המחקר לרשימה של טריגרים: תנאים שארגון יכול לתכנן בכוונה.</p>
+    <div class="credit r d5">דיוקן: Ehirsh, נחלת הכלל · Wikimedia Commons</div>
+  </div>
+</section>
+
 <!-- FLOW -->
 <section data-t="טריגרים לזרימה">
   <div class="wrap">
     <div class="kicker r">04 · אנשים, משמעות ומנהיגות</div>
     <h2 class="r">מתייחסים לאנשים כאנשים, והם מגיעים לביצועים גבוהים</h2>
-    <p class="sub r">תרבות עבודה טובה נשענת על תנאים שמאפשרים לאנשים להיכנס לזרימה</p>
+    <p class="sub r">תרבות עבודה טובה נשענת על תנאים שמאפשרים לאנשים להיכנס לזרימה<br><small style="font-size:.72em;opacity:.75">טריגרים אישיים: סטיבן קוטלר · טריגרים קבוצתיים: קית׳ סוייר</small></p>
     <div class="flow">
       <div class="r"><h3>טריגרים אישיים</h3><div class="chips">
         <span class="chip">סקרנות, תשוקה וייעוד</span><span class="chip">עצמאות</span><span class="chip">ריכוז מלא</span><span class="chip">לקיחת סיכון</span><span class="chip">חידוש</span><span class="chip">מורכבות</span><span class="chip">חוסר ודאות</span><span class="chip">מעורבות עמוקה</span><span class="chip">משוב מיידי</span><span class="chip">יעדים ברורים</span><span class="chip">יחס אתגר ומיומנות</span><span class="chip">יצירתיות וזיהוי דפוסים</span>
