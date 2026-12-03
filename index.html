@@ -256,6 +256,12 @@ section.in .road .ev{opacity:1;transform:none}
   .r,.words .w{opacity:1;transform:none;filter:none}
   .inf path.a{stroke-dashoffset:0}
 }
+
+.barn{overflow:hidden}
+.barn .barnf{position:absolute;top:0;left:-36%;width:136%;height:100%;border:0;pointer-events:none;opacity:0;transition:opacity 1.6s ease}
+.barn .barnf.on{opacity:1}
+.barn .barnshade{position:absolute;inset:0;pointer-events:none;background:linear-gradient(270deg,rgba(6,31,56,.96) 0%,rgba(6,31,56,.82) 34%,rgba(6,31,56,0) 56%)}
+.barn .wrap{position:relative;z-index:2}
 </style>
 </head>
 <body>
@@ -541,6 +547,17 @@ section.in .road .ev{opacity:1;transform:none}
   </div>
 </section>
 
+<!-- BARN -->
+<section class="dark barn" data-t="הרמת אסם">
+  <iframe class="barnf" data-src="barn/?embed&amp;lang=he" title="הרמת האסם: תחומי השירות של דבליפ בונים יחד" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
+  <div class="barnshade"></div>
+  <div class="wrap">
+    <div class="kicker r">03 · הרמת אסם</div>
+    <div class="q r" style="font-size:clamp(40px,5vw,76px)">כל תחום מרים<br><span style="color:var(--y)">קורה אחת.</span></div>
+    <p class="lead r d2" style="margin-top:20px;max-width:520px">כמו בהרמת אסם בקהילה: אף אחד לא בונה לבד, והמבנה עולה מהר יותר מכל מה שאדם אחד היה מצליח.</p>
+  </div>
+</section>
+
 <!-- RESPONSE 2 -->
 <section class="dom" data-t="14 סוכנים">
   <div class="wrap">
@@ -629,7 +646,7 @@ section.in .road .ev{opacity:1;transform:none}
 <!-- TOKENS -->
 <section data-t="ערך מתמשך">
   <div class="glow tr"></div>
-  <div class="wrap center"><div class="big r s" style="font-size:clamp(40px,6.4vw,96px);line-height:1.1">איך יוצרים ערך מתמשך<br>לאורך זמן באמצעות אסימונים?</div><div class="bar r d2"></div></div>
+  <div class="wrap center"><div class="big r s" style="font-size:clamp(40px,6.4vw,96px);line-height:1.1">איך יוצרים ערך מתמשך<br>לאורך זמן באמצעות טוקנים?</div><div class="bar r d2"></div></div>
 </section>
 
 <!-- END -->
@@ -718,6 +735,9 @@ const ln=el.querySelector('.ln:not(.e)');ln.style.setProperty('--L',Math.ceil(ln
 document.getElementById('lgS').innerHTML=SH.map((e,i)=>`<span><b>${i+1}</b>${e[1]}</span>`).join('');
 document.getElementById('lgA').innerHTML=AI.map((e,i)=>`<span><b>${String.fromCharCode(65+i)}</b>${e[1]}</span>`).join('');
 })();
+</script>
+<script>
+(function(){var f=document.querySelector('.barnf');if(!f)return;var io=new IntersectionObserver(function(e){if(e[0].isIntersecting||e[0].boundingClientRect.top<innerHeight*2){if(!f.src){f.src=f.dataset.src;f.onload=function(){setTimeout(function(){f.classList.add('on')},900)}}io.disconnect()}},{rootMargin:'150% 0px'});io.observe(f.closest('section'))})();
 </script>
 </body>
 </html>
