@@ -262,6 +262,33 @@ section.in .road .ev{opacity:1;transform:none}
 .barn .barnf.on{opacity:1}
 .barn .barnshade{position:absolute;inset:0;pointer-events:none;background:linear-gradient(270deg,rgba(6,31,56,.96) 0%,rgba(6,31,56,.82) 34%,rgba(6,31,56,0) 56%)}
 .barn .wrap{position:relative;z-index:2}
+
+#hero .wall{position:absolute;inset:0;background:url(assets/logowall.png) center/cover no-repeat;opacity:.95;animation:wallz 20s ease-in-out infinite alternate}
+@keyframes wallz{to{transform:scale(1.035)}}
+#hero .panel{position:relative;z-index:2;background:#fff;border-radius:30px;box-shadow:0 30px 80px rgba(6,31,56,.18);padding:clamp(28px,4vw,56px) clamp(28px,5vw,72px);width:min(1020px,72vw);min-height:min(600px,64vh);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+#hero .panel .bar{margin-inline:auto}
+#hero h1{font-size:clamp(40px,6vw,88px)}
+.storyg{display:grid;grid-template-columns:minmax(220px,300px) 1fr;gap:clamp(20px,3vw,44px);align-items:center;margin-top:18px}
+.storyg .cards{grid-template-columns:1fr;margin-top:0}
+.post{margin:0}
+.post img{display:block;width:100%;max-height:66vh;object-fit:cover;object-position:top;border-radius:14px;box-shadow:0 20px 50px rgba(6,31,56,.22)}
+.post figcaption{font-size:13px;color:var(--muted);margin-top:8px;text-align:center}
+@media(max-width:800px){.storyg{grid-template-columns:1fr}.post img{max-height:46vh}}
+
+.skys .sky{position:absolute;inset:0;pointer-events:none}
+.skys .sky img{position:absolute;height:auto}
+.skys .cl{opacity:0;transition:opacity 1.2s ease;animation:drift var(--d,8s) ease-in-out infinite alternate}
+.skys.in .cl{opacity:1}
+@keyframes drift{from{translate:-14px 0}to{translate:14px 0}}
+.skys .diver{opacity:0;transform:translate(-30%,-40%) rotate(-8deg);transition:opacity 1s ease,transform 1.6s cubic-bezier(.2,.8,.2,1)}
+.skys.in .diver{opacity:1;transform:none;animation:bob 4s ease-in-out 1.6s infinite alternate}
+@keyframes bob{to{translate:0 -12px;rotate:2deg}}
+.skys .wrap{position:relative;z-index:2;display:flex;justify-content:flex-start}
+.philo{position:absolute;left:4vw;bottom:0;height:min(66vh,600px);width:auto;mix-blend-mode:multiply;opacity:0;transform:translateY(30px);transition:opacity 1.4s ease .4s,transform 1.6s ease .4s;pointer-events:none}
+section.in .philo{opacity:1;transform:none}
+@media(max-width:900px){.philo{height:44vh;opacity:.25!important}.skys .sky{opacity:.35}}
+.philosec .wrap{position:relative;z-index:2;padding-inline-end:min(36vw,560px)}
+@media(max-width:900px){.philosec .wrap{padding-inline-end:0}}
 </style>
 </head>
 <body>
@@ -272,6 +299,18 @@ section.in .road .ev{opacity:1;transform:none}
 <div class="counter" id="ctr"><b>01</b> / 00</div>
 <div class="hint" id="hint"><kbd>←</kbd><kbd>→</kbd> או גלילה לניווט</div>
 
+<!-- 1 HERO -->
+<section id="hero" data-t="פתיחה">
+  <div class="glow"></div>
+  <div class="wall" role="img" aria-label="חלק מלקוחות דבליפ"></div>
+  <div class="wrap panel">
+    <img class="hero-logo r" src="assets/develeap-logo.svg" alt="Develeap">
+    <h1 class="words" data-words>דבליפ והמשחק <span class="hl">האינסופי</span></h1>
+    <div class="bar r d3"></div>
+    <div class="meta r d4"><b>שדרה ניהולית משפיעה</b> · אוניברסיטת בן־גוריון בנגב<br>דורי כפרי</div>
+  </div>
+</section>
+
 <!-- 0 DISCLAIMER -->
 <section id="disc" data-t="לפני שמתחילים">
   <div class="glow tr"></div>
@@ -279,22 +318,6 @@ section.in .road .ev{opacity:1;transform:none}
     <div class="kicker r">לפני שמתחילים</div>
     <div class="q2 r d1">אני כאן היום כדי לשתף <em>מה עובד אצלנו</em> בדבליפ.</div>
     <p class="lead r d3">אין בדברים שלי שום טענה שזו הדרך היחידה, או הדרך הטובה ביותר, עבורכם.</p>
-  </div>
-</section>
-
-<!-- 1 HERO -->
-<section id="hero" data-t="פתיחה">
-  <div class="glow"></div>
-  <svg class="inf" viewBox="0 0 600 300" aria-hidden="true">
-    <path class="b" d="M300 150 C 380 40, 560 40, 560 150 C 560 260, 380 260, 300 150 C 220 40, 40 40, 40 150 C 40 260, 220 260, 300 150 Z"/>
-    <path class="a" d="M300 150 C 380 40, 560 40, 560 150 C 560 260, 380 260, 300 150 C 220 40, 40 40, 40 150 C 40 260, 220 260, 300 150 Z"/>
-    <circle r="8"><animateMotion dur="9s" repeatCount="indefinite" path="M300 150 C 380 40, 560 40, 560 150 C 560 260, 380 260, 300 150 C 220 40, 40 40, 40 150 C 40 260, 220 260, 300 150 Z"/></circle>
-  </svg>
-  <div class="wrap">
-    <img class="hero-logo r" src="assets/develeap-logo.svg" alt="Develeap">
-    <h1 class="words" data-words>דבליפ והמשחק <span class="hl">האינסופי</span></h1>
-    <div class="bar r d3"></div>
-    <div class="meta r d4"><b>שדרה ניהולית משפיעה</b> · אוניברסיטת בן־גוריון בנגב<br>דורי כפרי</div>
   </div>
 </section>
 
@@ -314,26 +337,30 @@ section.in .road .ev{opacity:1;transform:none}
   </div>
 </section>
 
+<!-- 4 200 YEARS -->
+<section class="philosec" data-t="משחק של 200 שנה">
+  <div class="glow"></div>
+  <img class="philo" src="assets/philosopher.png" alt="איור של פילוסוף יווני שקוע במחשבה">
+  <div class="wrap">
+    <div class="kicker r">נקודת ההתחלה — איך המסע שלנו התחיל</div>
+    <p class="lead r" style="font-style:italic;color:var(--muted)">״מה שאנשים חושבים שהוא רגע הגילוי הוא למעשה גילוי השאלה.״ — ג׳ונאס סאלק</p>
+    <h1 class="r d2" style="font-size:clamp(46px,6.2vw,96px);margin-top:26px">איך מתחילים<br>משחק <span style="white-space:nowrap">של <span style="color:var(--y)" class="ltr">200</span> שנה?</span></h1>
+  </div>
+</section>
+
 <!-- 3 STORY -->
 <section data-t="הסיפור שלנו">
   <div class="wrap">
     <div class="kicker r">01 · הסיפור שלנו</div>
     <h2 class="r">דבליפ: הסיפור מבפנים</h2>
-    <div class="cards c2">
+    <div class="storyg">
+    <figure class="post r"><img src="assets/li-post.png" alt="הפוסט בלינקדאין: דבליפ, הסיפור מבפנים" loading="lazy"><figcaption>הפוסט המקורי בלינקדאין</figcaption></figure>
+    <div class="cards">
       <div class="card r"><div class="no">מי אנחנו</div><h3>דבליפ זו חברה שלא דומה לאחרות</h3><p>אנחנו מאמינים שאנשים טובים מכל רקע, מכל מגדר ומכל סיפור חיים צריכים לקבל הזדמנות.<br>אנחנו מאמינים בצמיחה אמיתית, כזו שמשתפת את כולם.<br><b style="color:var(--navy)">ואנחנו מאמינים בזה עד הסוף — עד כדי כך ש־80% מהחברה יהיו בבעלות העובדים עד 2042.</b></p></div>
       <div class="card r"><div class="no">אה, ואמרתי?</div><h3>Develeap Labs</h3><p>אנחנו גם מגייסים קרן השקעות ל־Develeap Labs.<br>אז זה הזמן להצטרף לעתיד של דבליפ.</p></div>
     </div>
   </div>
-</section>
-
-<!-- 4 200 YEARS -->
-<section data-t="משחק של 200 שנה">
-  <div class="glow"></div>
-  <div class="wrap">
-    <div class="kicker r">נקודת ההתחלה — איך המסע שלנו התחיל</div>
-    <p class="lead r" style="font-style:italic;color:var(--muted)">״מה שאנשים חושבים שהוא רגע הגילוי הוא למעשה גילוי השאלה.״ — ג׳ונאס סאלק</p>
-    <h1 class="r d2" style="font-size:clamp(56px,9vw,130px);margin-top:26px">איך מתחילים<br>משחק של <span style="color:var(--y)" class="ltr">200</span> שנה?</h1>
-  </div>
+</div>
 </section>
 
 <!-- 5 CEO -->
@@ -353,7 +380,15 @@ section.in .road .ev{opacity:1;transform:none}
 </section>
 
 <!-- 7 SAFE TO FAIL -->
-<section data-t="מקום בטוח להיכשל">
+<section class="skys" data-t="מקום בטוח להיכשל">
+  <div class="sky" aria-hidden="true">
+    <img class="cl" src="assets/cloud1.png" alt="" style="left:44.7%;top:11.4%;width:6.8%;--d:7s">
+    <img class="cl" src="assets/cloud4.png" alt="" style="left:7.9%;top:6.4%;width:17.8%;--d:9s">
+    <img class="cl" src="assets/cloud5.png" alt="" style="left:73.2%;top:6.4%;width:23.3%;--d:11s">
+    <img class="diver" src="assets/skydiver.png" alt="" style="left:2.1%;top:46.4%;width:44%">
+    <img class="cl" src="assets/cloud6.png" alt="" style="left:31.8%;top:59%;width:12.9%;--d:6s">
+    <img class="cl" src="assets/cloud2.png" alt="" style="left:11.3%;top:72%;width:19.2%;--d:8s">
+  </div>
   <div class="wrap"><div class="big r s" style="text-align:right">האם זה<br>מקום בטוח<br><span style="color:var(--y)">להיכשל</span> בו?</div></div>
 </section>
 
